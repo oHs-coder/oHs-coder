@@ -6,7 +6,7 @@ Sistemas embebidos · Instrumentación biomédica · Automatización industrial 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hosman%20Nieto-0A66C2?style=flat)](https://www.linkedin.com/in/hosman-nieto-998250378)
 
-> **In English:** Electronic Engineering student at Universidad Distrital (Bogotá, Colombia), expected to graduate in 2027. I build complete electronic systems (analog front-end, firmware, user interface and validation) in embedded systems, biomedical instrumentation, industrial automation with PLCs and digital control. I also apply AI, both inside the systems I build and as an everyday engineering tool.
+> **In English:** Electronic Engineering student at Universidad Distrital Francisco José de Caldas (Bogotá, Colombia), expected to graduate in 2027. I build complete electronic systems (analog front-end, firmware, user interface and validation) in embedded systems, biomedical instrumentation, industrial automation with PLCs and digital control. I also apply AI, both inside the systems I build and as an everyday engineering tool.
 
 ---
 
@@ -14,11 +14,11 @@ Sistemas embebidos · Instrumentación biomédica · Automatización industrial 
 
 Diseño sistemas electrónicos completos, desde el acondicionamiento analógico de una señal hasta el firmware, la interfaz y la validación con datos. Soy también Técnico en Instalaciones Eléctricas Residenciales del SENA.
 
-Actualmente hago mi pasantía de grado en la Oficina de Extensión (IDEXUD) de la universidad, donde desarrollo con un compañero un dashboard web (FastAPI, PostgreSQL, Docker, React) con un asistente de IA local en piloto.
+Actualmente hago mi pasantía de grado en la Oficina de Extensión – IDEXUD de la Universidad Distrital Francisco José de Caldas, donde desarrollo con un compañero un dashboard web (FastAPI, PostgreSQL, Docker, React) con un asistente de IA local en piloto.
 
 **Mi relación con la IA:**
 - **La entiendo por dentro:** implementé clasificadores desde cero con NumPy y entrené redes CNN y CNN-LSTM para señales biomédicas e imágenes.
-- **La integro en sistemas reales:** en la pasantía pusimos en piloto un modelo de lenguaje local (Ollama), con permisos de solo lectura y sin salida a internet, para que los datos de la institución no salgan de ella.
+- **La integro en sistemas reales:** en la pasantía en IDEXUD pusimos en piloto un modelo de lenguaje local (Ollama), con permisos de solo lectura y sin salida a internet, para que los datos no salgan de la Universidad Distrital.
 - **La uso como herramienta de trabajo:** programo, documento e investigo con asistentes como Claude Code, con un flujo propio de agentes especializados y una regla fija: ningún resultado se entrega sin verificarlo contra la fuente, la medición o la simulación.
 
 ---
