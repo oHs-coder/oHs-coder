@@ -1,12 +1,12 @@
 # Hosman Javier Nieto Cruz
 
-**Estudiante de Ingeniería Electrónica · Universidad Distrital Francisco José de Caldas · Bogotá, Colombia (grado previsto: 2027)**
+**Estudiante de Ingeniería Electrónica · Universidad Distrital Francisco José de Caldas · Bogotá, Colombia (materias terminadas; grado previsto: marzo de 2027)**
 
 Sistemas embebidos · Instrumentación biomédica · Automatización industrial (PLC) · Control digital · IA aplicada a la electrónica
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hosman%20Nieto-0A66C2?style=flat)](https://www.linkedin.com/in/hosman-nieto-998250378)
 
-> **In English:** Electronic Engineering student at Universidad Distrital Francisco José de Caldas (Bogotá, Colombia), expected to graduate in 2027. I build complete electronic systems (analog front-end, firmware, user interface and validation) in embedded systems, biomedical instrumentation, industrial automation with PLCs and digital control. I also apply AI, both inside the systems I build and as an everyday engineering tool.
+> **In English:** Electronic Engineering student at Universidad Distrital Francisco José de Caldas (Bogotá, Colombia), coursework completed, expected to graduate in March 2027. I build complete electronic systems (analog front-end, firmware, user interface and validation) in embedded systems, biomedical instrumentation, industrial automation with PLCs and digital control. I also apply AI, both inside the systems I build and as an everyday engineering tool.
 
 ---
 
